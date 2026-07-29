@@ -6,7 +6,7 @@
   <title>Sonidos del Folclor | A su consideración 2026</title>
   <meta name="description" content="Una selección de canciones, álbumes y artistas del folclor, a su consideración Latin Grammys® 2026.">
   <meta property="og:title" content="Sonidos del Folclor | A su consideración 2026">
-  <meta property="og:description" content="El folclor tiene su propia voz. Escucha 25 lanzamientos en YouTube.">
+  <meta property="og:description" content="El folclor tiene su propia voz. Escucha 26 lanzamientos en YouTube.">
   <meta property="og:image" content="og.png">
   <meta name="theme-color" content="#151814">
   <style>
@@ -43,7 +43,7 @@
       <p class="intro">Una selección de canciones, álbumes y artistas que llevan la música de nuestra tierra a nuevos horizontes.</p>
       <a class="primary" href="#coleccion">Explorar la selección <span aria-hidden="true">↓</span></a>
     </div>
-    <div class="hero-note" aria-hidden="true"><span>25</span><p>lanzamientos para escuchar</p></div>
+    <div class="hero-note" aria-hidden="true"><span>26</span><p>lanzamientos para escuchar</p></div>
   </header>
   <main>
     <section class="collection" id="coleccion">
@@ -87,7 +87,8 @@
       ["Luna del Llano Infinito","Noel Aparicio","Canción","23-p12-2.jpg","https://www.youtube.com/watch?v=eG0avyluDZY"],
       ["Diez Mil Grafitis","Edgardo Ramírez","Canción","24-p13-1.jpg","https://www.youtube.com/watch?v=BlAiwbl6PFQ"],
       ["La Promesa","Norelkys Rondón","Canción","25-p13-2.jpg","https://www.youtube.com/watch?v=_f_0B-yBzjw"],
-      ["Manolo Guerrero & Luis Colmenarez","Patio Sonoro","Sesión en vivo","26-p14-1.jpg","https://www.youtube.com/watch?v=MlaH-RLzpNg&list=OLAK5uy_n7Nt6cA_wX3y50EZR3GmZqenVRib0Lxxc&index=2"]
+      ["Manolo Guerrero & Luis Colmenarez","Patio Sonoro","Sesión en vivo","26-p14-1.jpg","https://www.youtube.com/watch?v=MlaH-RLzpNg&list=OLAK5uy_n7Nt6cA_wX3y50EZR3GmZqenVRib0Lxxc&index=2"],
+      ["Back To The Childhood","Maleh","Cortometraje musical","27-maleh-back-to-the-childhood.png","https://youtu.be/NzWwSPFYu-Y"]
     ];
     document.querySelector("#releases").innerHTML=releases.map(([title,artist,type,cover,href],i)=>`<a class="card" href="${href}" target="_blank" rel="noopener noreferrer" aria-label="Escuchar ${title} de ${artist} en YouTube"><div class="cover"><img src="covers/${cover}" alt="Portada de ${title}" loading="${i<6?"eager":"lazy"}"><div class="overlay"><span class="yt"><span class="play"></span></span></div></div><div class="copy"><p class="type">${type}</p><h3>${title}</h3><div class="artist"><p>${artist}</p><span class="arrow" aria-hidden="true">↗</span></div></div></a>`).join("");
   </script>
