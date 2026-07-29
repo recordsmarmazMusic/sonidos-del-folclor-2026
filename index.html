@@ -73,10 +73,10 @@
       ["Juguetería","Emily Galaviz","Álbum","08-p05-1.png","https://youtube.com/playlist?list=PLKiriFq_x6PGVG5G4u3sUNBdloW5Fs87I&si=CJoZhZU1x2ea6NlI"],
       ["Juguetería","Emily Galaviz","Canción","09-p05-2.jpg","https://www.youtube.com/watch?v=666icWKZTpw"],
       ["El Chimuzero","Canal del artista","Artista","10-p06-1.jpg","https://www.youtube.com/@elchimuzero"],
-      ["Desde Cero","El Chimuzero","Álbum","11-p06-2.png",yt("El Chimuzero Desde Cero álbum")],
+      ["Desde Cero","El Chimuzero","Álbum","11-p06-2.png","https://youtube.com/playlist?list=PL7I87J9Inb4whk4m8sjVOYb6pr9qssKUK&si=euDwzIRVfM5xYQCi"],
       ["El Último Baile","El Chimuzero","Canción","12-p07-1.jpg","https://www.youtube.com/watch?v=LoIhcSeTpkQ"],
       ["La Nostalgia de un Llanero","Alí Cabello","Canción","13-p07-2.jpg","https://www.youtube.com/watch?v=IOwIlHDU_tI"],
-      ["Eternamente Enamorado","Alí Cabello","Álbum","14-p08-1.jpg",yt("Alí Cabello Eternamente Enamorado álbum")],
+      ["Eternamente Enamorado","Alí Cabello","Álbum","14-p08-1.jpg","https://youtube.com/playlist?list=PLoj7wttaS3uOJws-yFcj7OBSB8AgSvEGT&si=vDbGkFWcuaPxRB4Y"],
       ["El Gabán Trabalenguas (Remix)","Ámbar Montilla & Greko En La Base","Canción","15-p08-2.jpg","https://www.youtube.com/watch?v=JZfBB_-exeU"],
       ["El Gabán Trabalenguas","Ámbar Montilla","Canción","16-p09-1.jpg","https://www.youtube.com/watch?v=UddIU85LLMo"],
       ["Yo Soy Modelo 69","Vitico Castillo","Canción","17-p09-2.jpg","https://www.youtube.com/watch?v=bTNZccgLg78"],
@@ -88,7 +88,7 @@
       ["Luna del Llano Infinito","Noel Aparicio","Canción","23-p12-2.jpg","https://www.youtube.com/watch?v=eG0avyluDZY"],
       ["Diez Mil Grafitis","Edgardo Ramírez","Canción","24-p13-1.jpg","https://www.youtube.com/watch?v=BlAiwbl6PFQ"],
       ["La Promesa","Norelkys Rondón","Canción","25-p13-2.jpg","https://www.youtube.com/watch?v=_f_0B-yBzjw"],
-      ["Manolo Guerrero & Luis Colmenarez","Patio Sonoro","Sesión en vivo","26-p14-1.jpg",yt("Patio Sonoro Manolo Guerrero Luis Colmenarez")]
+      ["Manolo Guerrero & Luis Colmenarez","Patio Sonoro","Sesión en vivo","26-p14-1.jpg","https://www.youtube.com/watch?v=MlaH-RLzpNg&list=OLAK5uy_n7Nt6cA_wX3y50EZR3GmZqenVRib0Lxxc&index=2"]
     ];
     document.querySelector("#releases").innerHTML=releases.map(([title,artist,type,cover,href],i)=>`<a class="card" href="${href}" target="_blank" rel="noopener noreferrer" aria-label="Escuchar ${title} de ${artist} en YouTube"><div class="cover"><img src="covers/${cover}" alt="Portada de ${title}" loading="${i<6?"eager":"lazy"}"><div class="overlay"><span class="yt"><span class="play"></span></span></div><span class="num">${String(i+1).padStart(2,"0")}</span></div><div class="copy"><p class="type">${type}</p><h3>${title}</h3><div class="artist"><p>${artist}</p><span class="arrow" aria-hidden="true">↗</span></div></div></a>`).join("");
   </script>
